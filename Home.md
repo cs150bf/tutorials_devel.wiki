@@ -1,4 +1,4 @@
-![Casper-Logo](https://casper.berkeley.edu/wiki/images/4/4e/SAlbcgt9_casper_logo-1.png)
+![Casper-Logo](https://casper.berkeley.edu/wiki/images/thumb/4/4e/SAlbcgt9_casper_logo-1.png/120px-SAlbcgt9_casper_logo-1.png)
 
 # Table of Contents
 1. [Introduction](#h1-0)
