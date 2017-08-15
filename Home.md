@@ -1,3 +1,5 @@
+![Casper-Logo](https://casper.berkeley.edu/wiki/images/4/4e/SAlbcgt9_casper_logo-1.png)
+
 # Table of Contents
 1. [Introduction](#h1-0)
 2. [Set up Guide and Help Page](#h1-1)
