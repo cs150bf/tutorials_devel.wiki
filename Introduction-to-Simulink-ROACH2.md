@@ -7,7 +7,7 @@
 # Table of Contents
 
 1. [Introduction](#h1-0)
-2. Setup(#h1-1)
+2. [Setup](#h1-1)
 
 ## Introduction<a name="h1-0"></a>
 
